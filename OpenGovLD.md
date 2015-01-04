@@ -4,6 +4,12 @@
 
 This page is to become a compilation of material which _might_ help implementing OpenGovLD exports (https://github.com/okfde/ris-web/issues/6). First complete implementation (as far as the data is available) is planned for Summer 2015.
 
+## Tasks
+
+- handle media types (`application/ld+json`)
+- modify `oparl_basic` in `oparl.py`. Then call something like "oparl_body_data" or "oparl_body_data_ld"
+- refactor: automatic export conversions
+
 ## Python libraries and tools
 
 _mimerender_ is a Python module for RESTful HTTP Content Negotiation
