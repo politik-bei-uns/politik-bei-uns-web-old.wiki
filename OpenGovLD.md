@@ -2,7 +2,7 @@
 
 [OpenGovLD](https://github.com/OpenGovLD/specs/) is a specification developed in the [Open Government Community Group of the W3C](http://www.w3.org/community/opengov/).
 
-This page is to become a compilation of material which _might_ help implementing OpenGovLD exports (https://github.com/okfde/ris-web/issues/6) and imports (https://github.com/okfde/ris-web/issues/13). First complete implementations (as far as the data is available) are planned for Summer 2015 (maybe earlier, maybe later).
+This page is to become a compilation of material which _might_ help implementing OpenGovLD exports for ris-web and ris-scraper (https://github.com/okfde/ris-web/issues/6 and https://github.com/okfde/ris-scraper/issues/1) and imports (https://github.com/okfde/ris-web/issues/13). First complete implementations (as far as the data is available) are planned for Summer 2015 (maybe earlier, maybe later).
 
 ## Tasks
 
