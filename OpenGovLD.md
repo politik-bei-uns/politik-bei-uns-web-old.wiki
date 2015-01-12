@@ -9,8 +9,9 @@ This page is to become a compilation of material which _might_ help implementing
 - Evaluate if implementation in JavaScript for MongoDB is possible
 - Handle media types (differentiate between `application/ld+json` and `application/json`). Additional RDF serializations can very easily be provided/consumed as well if RDFLib is used. That library supports "RDF/XML, N3, NTriples, N-Quads, Turtle, TriX, RDFa and Microdata". 
 - Modify `oparl_basic` in `oparl.py`. Then call something like "oparl_body_data" or "oparl_body_data_ld"
-- Refactor: automatic export conversions
 - Analyse ris-scraper and ris-web code to see what can be (re-)used
+- Refactor: automatic export conversions
+- Research how JSON-LD language maps can best be represented in MongoDB (create one property per language?)
 - Test: export after import should be mostly identical
 
 ## Python libraries and tools
