@@ -1,3 +1,5 @@
-Welcome to the ris-web wiki!
+Willkommen bei der Weboberfläche des offenen Ratsinformationssystems.
 
-[[OpenGovLD]]
+Eine Installationsanleitung befindet sich hier: [[Installation]]
+
+Es gibt zudem eine Seite zu der Erweiterung [[OpenGovLD]]
