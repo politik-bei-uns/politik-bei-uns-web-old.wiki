@@ -15,7 +15,7 @@ chmod 755 install.sh
 
 Der Installer downloaded nun zahlreiche Pakete, erstellt Virtual Enviroments etc. Zwischendurch fragt er für Java 8 nach, dort muss eine Lizenz bestätigt werden.
 
-Nach Ausführung (Achtung, das dauert ein wenig) Können wir die Konfiguration anpassen. Die meisten Werte stimmen bereits, aber drei Werte müssen angepasst werden:
+Nach Ausführung (Achtung, das dauert ein wenig) können wir die Konfiguration anpassen. Die meisten Werte stimmen bereits, aber drei Werte müssen angepasst werden:
 ````bash
 sudo -i -u ris
 cd /srv/www/ris-web/
