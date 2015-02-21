@@ -4,7 +4,7 @@ Politik bei Uns ist eine offene Plattform, bei grundsätzlich jede Stadt online 
 
 In [dem OpenRIS-Scraper Projekt hier auf Github](https://github.com/okfde/ris-scraper) befindet sich ein Scraper, welcher SessionNet (ASP und PHP) sowie in einer frühen Alpha auch AllRis unterstützt. Um eine Stadt mit diesen beiden Ratsinformationssystemen online zu bringen, brauchen wir also diesen Scraper, um die Konfiguration zu erstellen.
 
-Eine (Installationsanleitung mitsamt eines Installer Scriptes)[https://github.com/okfde/ris-web/wiki/Installation] für Scraper und Webinterface findet sich ebenfalls auf Github. Wenn die Stadt ein anderes RIS einsetzt, muss das passende Scraper-Modul dazu erst entwickelt werden. Dort freuen wir uns auf Code!
+Eine [Installationsanleitung mitsamt eines Installer Scriptes](https://github.com/okfde/ris-web/wiki/Installation) für Scraper und Webinterface findet sich ebenfalls auf Github. Wenn die Stadt ein anderes RIS einsetzt, muss das passende Scraper-Modul dazu erst entwickelt werden. Dort freuen wir uns auf Code!
 
 # Die Scraperkonfiguration
 
