@@ -1,13 +1,13 @@
 Für die Installation gibt es mit der install.sh ein Installer Script. Dieses installiert auf einem frischen Ubuntu 14.04 sowohl Scraper als auch Weboberfläche. Die Konfiguration beider Projekte liegt in der MongoDB.
 
-Um den Installer zu nutzen, brauchen wir einen Systemnutzer namens ris. Diesen legen wir an mittels:
+Um den Installer zu nutzen, brauchen wir einen Systemnutzer namens ris. Dazu holen wir uns Rootrechte und legen diesen an mittels:
 ````bash
+sudo -i
 adduser ris
 ````
 
-Anschließend holen wir uns Rootrechte, downloaden wir den Installer, machen diesen ausführbar und führen ihn aus:
+Anschließend downloaden wir den Installer, machen diesen ausführbar und führen ihn aus:
 ````bash
-sudo -i
 wget https://raw.githubusercontent.com/okfde/ris-web/master/install.sh
 chmod 755 install.sh
 ./install.sh
