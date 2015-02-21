@@ -49,10 +49,10 @@ Die IDs der Bodies benötigt man nicht nur für die Regionen, sondern auch für 
 ````bash
 deactivate
 cd ../ris-scraper
-source venv/bin/activate`
+source venv/bin/activate
 ````
 
 Dort können wir dann gemäß der [Scraper-Anleitung](https://github.com/okfde/ris-scraper/wiki/Benutzung) z.B. den Januar 2014 scrapen:
 ````bash
-python main.py --interactive DEBUG --bodyid 549ad6881ae6a038f9b5e1a1 --start 2014-01 --end 2014-01
+python main.py --interactive DEBUG --body 549ad6881ae6a038f9b5e1a1 --start 2014-01 --end 2014-01
 ````
