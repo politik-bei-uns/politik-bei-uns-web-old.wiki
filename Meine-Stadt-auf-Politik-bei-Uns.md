@@ -185,4 +185,9 @@ Manchmal haben RIS stadtspezifische Ergänzungen in den HTML-Vorlagen, so dass d
 
 Hier werden lediglich die xpath MEETING_DETAIL_TITLE und PAPER_DETAIL_TITLE ergänzt, weil diese in Moers anders lauten als in dem normalen SessioNet Template.
 
-Die globale Konfiguration gibt es in http://ubunturechner:23000/admin/config bzw. (als Template)[https://github.com/okfde/ris-web/blob/master/config/init.config.json]. Diese Vorlage wird auch nicht verändert, d.h. wenn eine Ergänzung nötig ist, so muss diese in die Stadtkonfiguration!
+Die globale Konfiguration gibt es in http://ubunturechner:23000/admin/config bzw. [als Template](https://github.com/okfde/ris-web/blob/master/config/init.config.json). Diese Vorlage wird auch nicht verändert, d.h. wenn eine Ergänzung nötig ist, so muss diese in die Stadtkonfiguration!
+
+
+# Die fertige Konfiguration
+
+Du hast eine fertige Stadtkonfiguration? Perfekt! Dann lasse Sie uns zukommen - z.B. [via E-Mail](mailto:kontakt@politik-bei-uns.de)
