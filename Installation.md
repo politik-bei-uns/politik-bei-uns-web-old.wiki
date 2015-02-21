@@ -56,3 +56,17 @@ Dort können wir dann gemäß der [Scraper-Anleitung](https://github.com/okfde/r
 ````bash
 python main.py --interactive DEBUG --body 549ad6881ae6a038f9b5e1a1 --start 2014-01 --end 2014-01
 ````
+
+Um die Weboberfläche zum Laufen zu bekommen, müssen zusätzlich noch einige Helper-Scripte ausgeführt werden:
+````bash
+deactivate
+cd ../ris-web
+source venv/bin/activate
+python scripts/generate_fulltext.py 549ad6881ae6a038f9b5e1a1
+python scripts/generate_thumbs.py 549ad6881ae6a038f9b5e1a1
+python scripts/generate_xml_sitemaps.py
+python scripts/elasticsearch_import.py
+python scripts/generate_data_dump.py
+python scripts/export_attachments.py
+
+````
