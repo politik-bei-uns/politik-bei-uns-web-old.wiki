@@ -22,7 +22,9 @@ cd /srv/www/ris-web/
 nano config.py
 ````
 
-Angebpasst werden müssen BASIC_AUTH_USERNAME, BASIC_AUTH_PASSWORD und SECRET_KEY. In Secret Key sollten ca. 32 zufällige Zahlen, Buchstaben und Sonderzeichen.
+Hinweis: Falls `config.py dort noch nicht existiert, dann existiert `config_dist.py` und kann kopiert werden.
+
+Angepasst werden müssen BASIC_AUTH_USERNAME, BASIC_AUTH_PASSWORD und SECRET_KEY. In Secret Key sollten ca. 32 zufällige Zahlen, Buchstaben und Sonderzeichen.
 
 Anschließend können wir das Virtual Enviroment aktivieren und den Entwicklungsserver starten:
 ````bash
