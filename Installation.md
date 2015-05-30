@@ -37,11 +37,11 @@ python runserver.py
 Unter http://ubunturechner:23000/admin/config können wir nun den eben gesetzten Nutzernamen und das Passwort eingeben und erhalten Zugriff auf die Konfiguration. Dort müssen vor allem die Werte `api_url` und `base_url` auf die Serveradresse angepasst werden (beim Entwicklungsserver sinnigerweise `ubunturechner:23000`).
 
 Unter http://ubunturechner:23000/admin/bodies kann man nun Städte hinzufügen. Eine Vorlage einer Stadtkonfiguration [befindet sich hier](https://github.com/okfde/ris-web/blob/master/config/init.body.json). Anzupassen sind dort folgende Werte:
-* "county" - der Landkreis, bei einer kreisfreien Stadt die Stadt selbst.
-* "base_url" - die Original URL, also z.B. bei Bochum "https://session.bochum.de/bi/"
-* "type" - der Typus. Im Moment funktionieren "sessionnet-asp" und "sessionnet-php"
-* "name" - Name der Stadt
-* "rgs" - Regionalschlüssel der Stadt, eine 10stellige Nummer. Findet man via Google, 059110000000 für Bochum
+* `county` - der Landkreis, bei einer kreisfreien Stadt die Stadt selbst.
+* `base_url` - die Original URL, also z.B. bei Bochum `https://session.bochum.de/bi/`
+* `type` - der Typus. Im Moment funktionieren `sessionnet-asp` und `sessionnet-php`
+* `name` - Name der Stadt
+* `rgs` - Regionalschlüssel der Stadt, eine 10stellige Nummer. Findet man via Google, `059110000000` für Bochum
 
 Mit diesen Informationen kann man bereits den Scraper starten. Für die Weboberfläche benötigen wir noch die Definition der Regionen. Dies geht unter http://ubunturechner:23000/admin/regions.
 
