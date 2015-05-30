@@ -22,7 +22,7 @@ cd /srv/www/ris-web/
 nano config.py
 ````
 
-Hinweis: Falls `config.py dort noch nicht existiert, dann existiert `config_dist.py` und kann kopiert werden.
+Hinweis: Falls `config.py` dort noch nicht existiert, dann existiert `config_dist.py` und kann kopiert werden.
 
 Angepasst werden müssen BASIC_AUTH_USERNAME, BASIC_AUTH_PASSWORD und SECRET_KEY. In Secret Key sollten ca. 32 zufällige Zahlen, Buchstaben und Sonderzeichen.
 
