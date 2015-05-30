@@ -1,6 +1,8 @@
-Für die Installation gibt es mit der install.sh ein Installer Script. Dieses installiert auf einem frischen Ubuntu 14.04 sowohl Scraper als auch Weboberfläche. Die Konfiguration beider Projekte liegt in der MongoDB.
+Für die Installation gibt es mit der `install.sh` ein Installer Script. Dieses installiert auf einem frischen Ubuntu 14.04 sowohl Scraper als auch Weboberfläche. Die Konfiguration beider Projekte liegt in der MongoDB.
 
-Um den Installer zu nutzen, brauchen wir einen Systemnutzer namens ris. Dazu holen wir uns Rootrechte und legen diesen an mittels:
+Hinweis für Debian: `install.sh` kann mit einer kleinen Änderung betreffend der Installation von Java auch für die Installation auf Debian-System verwendet werden.
+
+Um den Installer zu nutzen, brauchen wir einen Systemnutzer namens `ris`. Dazu holen wir uns Rootrechte und legen diesen an mittels:
 ````bash
 sudo -i
 adduser ris
@@ -32,7 +34,7 @@ source venv/bin/activate
 python runserver.py
 ````
 
-Unter http://ubunturechner:23000/admin/config können wir nun den eben gesetzten Nutzernamen und das Passwort eingeben und erhalten Zugriff auf die Konfiguration. Dort müssen vor allem die Werte "api_url" und "base_url" auf die Serveradresse angepasst werden (beim Entwicklungsserver sinnigerweise ubunturechner:23000).
+Unter http://ubunturechner:23000/admin/config können wir nun den eben gesetzten Nutzernamen und das Passwort eingeben und erhalten Zugriff auf die Konfiguration. Dort müssen vor allem die Werte `api_url` und `base_url` auf die Serveradresse angepasst werden (beim Entwicklungsserver sinnigerweise `ubunturechner:23000`).
 
 Unter http://ubunturechner:23000/admin/bodies kann man nun Städte hinzufügen. Eine Vorlage einer Stadtkonfiguration [befindet sich hier](https://github.com/okfde/ris-web/blob/master/config/init.body.json). Anzupassen sind dort folgende Werte:
 * "county" - der Landkreis, bei einer kreisfreien Stadt die Stadt selbst.
@@ -43,11 +45,11 @@ Unter http://ubunturechner:23000/admin/bodies kann man nun Städte hinzufügen. 
 
 Mit diesen Informationen kann man bereits den Scraper starten. Für die Weboberfläche benötigen wir noch die Definition der Regionen. Dies geht unter http://ubunturechner:23000/admin/regions.
 
-Als erstes brauchen wir eine große Default Region, z.B. Deutschland. Diese enthält dann alle IDs, welche unter http://ubunturechner:23000/admin/bodies zu finden sind. Hat man die Default Region erstellt, muss man die ID der Default Region in der Config unter http://ubunturechner:23000/admin/config in den Wert "region_default" eintragen.
+Als erstes brauchen wir eine große Default Region, z.B. Deutschland. Diese enthält dann alle IDs, welche unter http://ubunturechner:23000/admin/bodies zu finden sind. Hat man die Default Region erstellt, muss man die ID der Default Region in der Config unter http://ubunturechner:23000/admin/config in den Wert `region_default` eintragen.
 
 Anschließend können (müssen aber nicht) weitere Regionen erstellt werden.
 
-Die IDs der Bodies benötigt man nicht nur für die Regionen, sondern auch für den Scraper. Wir kopieren eine solche Body ID - z.B. 549ad6881ae6a038f9b5e1a1 - und wechseln auf den Scraper:
+Die IDs der Bodies benötigt man nicht nur für die Regionen, sondern auch für den Scraper. Wir kopieren eine solche Body ID - z.B. `549ad6881ae6a038f9b5e1a1` - und wechseln auf den Scraper:
 ````bash
 deactivate
 cd ../ris-scraper
