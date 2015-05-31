@@ -61,7 +61,7 @@ Dort können wir dann gemäß der [Scraper-Anleitung](https://github.com/okfde/r
 python main.py --interactive DEBUG --body 549ad6881ae6a038f9b5e1a1 --start 2014-01 --end 2014-01
 ````
 
-Um die Weboberfläche zum Laufen zu bekommen, müssen zusätzlich noch einige Helper-Scripte ausgeführt werden:
+Um die Weboberfläche zum Laufen zu bekommen, müssen zusätzlich noch einige Helper-Scripte ausgeführt werden. Die Ausführung dauert üblicherweise eine Weile:
 ````bash
 deactivate
 cd ../ris-web
