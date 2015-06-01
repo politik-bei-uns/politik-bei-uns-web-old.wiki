@@ -11,6 +11,7 @@ This page is to become a compilation of material which _might_ help implementing
 - [x] Handle media types (differentiate between `application/ld+json` and `application/json`). Additional RDF serializations can very easily be provided/consumed as well if RDFLib is used. That library supports "RDF/XML, N3, NTriples, N-Quads, Turtle, TriX, RDFa and Microdata". _Result: Not necessary due to use of LDP._
 - [ ] Modify `oparl_basic` in `oparl.py`. Then call something like "oparl_body_data" or "oparl_body_data_ld"
 - [ ] Analyse ris-scraper and ris-web code to see what can be (re-)used
+- [ ] Create API which is usable for ris-web <-> ris-scraper, so that MongoDB storage can be replaced by LDP 
 - [x] Refactor: automatic export conversions. _Result: Not necessary due to use of LDP._
 - [x] Research how JSON-LD language maps can best be represented in MongoDB (create one property per language?). _Result: Not necessary due to use of LDP._
 - [ ] Test: export after import should be mostly identical
