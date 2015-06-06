@@ -68,7 +68,16 @@ cd ../ris-web
 source venv/bin/activate
 python scripts/generate_fulltext.py 549ad6881ae6a038f9b5e1a1
 python scripts/generate_thumbs.py 549ad6881ae6a038f9b5e1a1
+````
+
+Folgendes Skript bereitet eine Sitemap für Suchmaschinen auf. Dadurch können diese Dokumente und Dateien einfacher erschliessen.
+
+````bash
+mkdir /srv/www/ris-web/webapp/static/sitemap
 python scripts/generate_xml_sitemaps.py
+````
+Und der Rest der Installation:
+````bash
 python scripts/elasticsearch_import.py
 python scripts/generate_data_dump.py
 python scripts/export_attachments.py
