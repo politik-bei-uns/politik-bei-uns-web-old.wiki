@@ -72,5 +72,6 @@ python scripts/generate_xml_sitemaps.py
 python scripts/elasticsearch_import.py
 python scripts/generate_data_dump.py
 python scripts/export_attachments.py
-
 ````
+
+Anschliessend muss der Server neu gestartet werden, damit alle Änderungen wirksam werden. Danach kann http://ubunturechner:23000 aufgerufen werden.
