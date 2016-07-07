@@ -41,7 +41,7 @@ Unter http://ubunturechner:23000/admin/bodies kann man nun Städte hinzufügen. 
 * `base_url` - die Original URL, also z.B. bei Bochum `https://session.bochum.de/bi/`
 * `type` - der Typus. Im Moment funktionieren `sessionnet-asp` und `sessionnet-php`
 * `name` - Name der Stadt
-* `rgs` - Regionalschlüssel der Stadt, eine 10stellige Nummer. Findet man via Google, `059110000000` für Bochum
+* `rgs` - Regionalschlüssel der Stadt, eine [zwölfstellige Nummer](https://de.wikipedia.org/wiki/Amtlicher_Gemeindeschl%C3%BCssel#Regionalschl.C3.BCssel), `059110000000` für Bochum
 
 Mit diesen Informationen kann man bereits den Scraper starten. Für die Weboberfläche benötigen wir noch die Definition der Regionen. Dies geht unter http://ubunturechner:23000/admin/regions.
 
